@@ -1,6 +1,6 @@
 package core.java;
 
-public class Lab_16_TO_PracticeEx {
+public class Lab16_TO_PracticeEx {
     public static void main(String[] args) {
         int Suraj = 400;
         int Niki  = 500;
