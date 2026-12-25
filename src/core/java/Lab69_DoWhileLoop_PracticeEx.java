@@ -6,7 +6,7 @@ public class Lab69_DoWhileLoop_PracticeEx {
         do {
             System.out.println("Can Vote");
             age++;
-        }while(age<20);
+        }while(age<21);
 
     }
 }
